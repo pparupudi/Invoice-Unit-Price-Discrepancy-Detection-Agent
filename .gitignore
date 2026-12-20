@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# downloaded embedding model and local Qdrant store (rebuilt by ingest_contracts.py)
+.fastembed_cache/
+qdrant_data/
+.DS_Store
